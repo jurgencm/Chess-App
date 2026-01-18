@@ -6,8 +6,17 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		79BE3B022F1C7EA20033EC90 /* chessgame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79BE3B012F1C7E960033EC90 /* chessgame.swift */; };
+		79BE3B042F1C7EDF0033EC90 /* Chessai.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79BE3B032F1C7ED20033EC90 /* Chessai.swift */; };
+		79BE3B062F1C7F1E0033EC90 /* Chess3d.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79BE3B052F1C7F100033EC90 /* Chess3d.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		79BE3AF02F1C7E800033EC90 /* Chess.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Chess.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		79BE3B012F1C7E960033EC90 /* chessgame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = chessgame.swift; sourceTree = "<group>"; };
+		79BE3B032F1C7ED20033EC90 /* Chessai.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Chessai.swift; sourceTree = "<group>"; };
+		79BE3B052F1C7F100033EC90 /* Chess3d.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Chess3d.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +41,9 @@
 		79BE3AE72F1C7E800033EC90 = {
 			isa = PBXGroup;
 			children = (
+				79BE3B052F1C7F100033EC90 /* Chess3d.swift */,
+				79BE3B032F1C7ED20033EC90 /* Chessai.swift */,
+				79BE3B012F1C7E960033EC90 /* chessgame.swift */,
 				79BE3AF22F1C7E800033EC90 /* Chess */,
 				79BE3AF12F1C7E800033EC90 /* Products */,
 			);
@@ -119,6 +131,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				79BE3B042F1C7EDF0033EC90 /* Chessai.swift in Sources */,
+				79BE3B022F1C7EA20033EC90 /* chessgame.swift in Sources */,
+				79BE3B062F1C7F1E0033EC90 /* Chess3d.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
